@@ -1,19 +1,15 @@
-# Daftar periksa ketua kelompok
+# Daftar Periksa Pengumpulan — Kelompok 2 Desa Karang Sari
 
-## Sebelum mengunggah
-
-- [ ] Identitas kelompok dan nama berkas sudah sesuai.
-- [ ] Laporan menggunakan template resmi.
-- [ ] Artikel, bukti submit dan LoA sudah disertakan jika tersedia.
-- [ ] Produk atau repositori dapat diakses dan langkah pada User Guide sudah dicoba.
-- [ ] Mitra desa telah menandatangani BAST. Rencana hosting dan penanggung jawab mitra tercantum.
-- [ ] Izin mitra, izin publikasi data/foto, pernyataan orisinalitas dan pengungkapan AI sudah diperiksa.
-- [ ] Salinan publik sesuai izin tertulis. Tidak ada kata sandi, kunci API atau data pribadi yang tidak boleh dipublikasikan.
-- [ ] Slide akhir dan daftar tautan luaran sudah lengkap.
-
-## Setelah mengunggah
-
-- [ ] Buka tautan GitHub di jendela privat tanpa masuk akun. Coba unduh dan buka setiap dokumen.
-- [ ] Uji tautan produk, video demonstrasi dan artikel yang tersedia. Periksa kembali tautan setelah perubahan nama berkas.
-- [ ] Kirim tautan folder melalui kanal yang ditentukan lalu simpan bukti pengiriman secara pribadi.
-- [ ] Ingatkan setiap anggota, termasuk ketua, untuk mengirim logbook masing-masing.
+- [x] Laporan akhir ada di `01_Laporan_Akhir/`
+- [x] Artikel ilmiah dan bukti publikasi ada di `02_Artikel_Ilmiah/`
+- [x] User guide ada di `03_Produk_dan_User_Guide/`
+- [x] BAST ada di `04_BAST/`
+- [x] Dokumen izin dan etika ada di `05_Izin_dan_Etika/`
+- [x] Slide presentasi akhir ada di `06_Presentasi_Akhir/`
+- [x] Tautan luaran ada di `07_Tautan_Luaran/`
+- [x] Logbook individu empat anggota ada di `Logbook_Individu/`
+- [ ] Tanda tangan dosen pengampu di lembar persetujuan laporan akhir
+- [ ] Ekspor laporan akhir versi bertanda tangan dosen
+- [ ] Unggah struktur ini ke repositori GitHub publik
+- [ ] Buka tautan GitHub di jendela privat tanpa login dan coba unduh tiap dokumen
+- [ ] Ketua kelompok submit tautan sebelum Minggu, 20 Desember 2026 pukul 00.00 WIB
