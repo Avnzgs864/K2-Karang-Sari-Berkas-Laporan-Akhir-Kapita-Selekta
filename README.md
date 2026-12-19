@@ -6,7 +6,6 @@ Pengembangan Sistem Informasi Profil Desa dan Layanan Pengajuan Surat Online Ber
 - Kelompok: 2
 - Desa mitra: Desa Karang Sari, Jati Agung, Lampung Selatan
 - Indikator SDGs: 16.6.2(a) dan 16.10.2(a)
-- Batas pengumpulan: Minggu, 20 Desember 2026 pukul 00.00 WIB
 - Kanal pengumpulan: Kuliah2, slot Final Project RB (ketua kelompok mengirim satu tautan folder GitHub publik)
 
 ## Anggota
