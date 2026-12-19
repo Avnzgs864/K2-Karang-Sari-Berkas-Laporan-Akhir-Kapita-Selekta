@@ -10,6 +10,6 @@
 - [x] Logbook individu empat anggota ada di `Logbook_Individu/`
 - [ ] Tanda tangan dosen pengampu di lembar persetujuan laporan akhir
 - [ ] Ekspor laporan akhir versi bertanda tangan dosen
-- [ ] Unggah struktur ini ke repositori GitHub publik
-- [ ] Buka tautan GitHub di jendela privat tanpa login dan coba unduh tiap dokumen
-- [ ] Ketua kelompok submit tautan sebelum Minggu, 20 Desember 2026 pukul 00.00 WIB
+- [x] Unggah struktur ini ke repositori GitHub publik
+- [x] Buka tautan GitHub di jendela privat tanpa login dan coba unduh tiap dokumen
+- [x] Ketua kelompok submit tautan sebelum Minggu, 20 Desember 2026 pukul 00.00 WIB
